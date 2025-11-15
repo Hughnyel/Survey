@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 id="title">Student Feedback Survey</h1>
+    <p id="description">
+      Thank you for taking the time to share your feedback. Your responses help us improve!
+    </p>
+
+    <form id="survey-form">
+
+      <!-- NAME -->
+      <label id="name-label" for="name">Name</label>
+      <input 
+        type="text" 
+        id="name" 
+        name="name"
+        placeholder="Enter your full name" 
+        required
+      />
+
+      <!-- EMAIL -->
+      <label id="email-label" for="email">Email</label>
+      <input 
+        type="email" 
+        id="email" 
+        name="email"
+        placeholder="Enter your email address" 
+        required
+      />
+
+      <!-- NUMBER -->
+      <label id="number-label" for="number">Age</label>
+      <input 
+        type="number" 
+        id="number" 
+        name="age"
+        placeholder="Enter your age"
+        min="10" 
+        max="100" 
+        required
+      />
+
+      <!-- DROPDOWN -->
+      <label for="dropdown">Which option best describes your role?</label>
+      <select id="dropdown" name="role" required>
+        <option value="">Select a role</option>
+        <option value="student">Student</option>
+        <option value="professional">Professional</option>
+        <option value="other">Other</option>
+      </select>
+
+      <!-- RADIO BUTTONS -->
+      <p>How satisfied are you with our program?</p>
+      <label>
+        <input type="radio" name="satisfaction" value="very" required>
+        Very Satisfied
+      </label>
+      <label>
+        <input type="radio" name="satisfaction" value="somewhat">
+        Somewhat Satisfied
+      </label>
+      <label>
+        <input type="radio" name="satisfaction" value="not">
+        Not Satisfied
+      </label>
+
+      <!-- CHECKBOXES -->
+      <p>Which topics interested you the most? (Check all that apply)</p>
+      <label>
+        <input type="checkbox" name="topics" value="html"> HTML
+      </label>
+      <label>
+        <input type="checkbox" name="topics" value="css"> CSS
+      </label>
+      <label>
+        <input type="checkbox" name="topics" value="javascript"> JavaScript
+      </label>
+
+      <!-- TEXTAREA -->
+      <label for="comments">Additional Comments:</label>
+      <textarea 
+        id="comments" 
+        name="comments" 
+        placeholder="Write your comments here..."
+      ></textarea>
+
+      <!-- SUBMIT BUTTON -->
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
